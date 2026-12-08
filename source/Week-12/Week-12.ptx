@@ -129,12 +129,12 @@
                 Many taxes are hard to classify in this regressive, proportional, progressive classification.
                 Take payroll taxes, for example (Social Security and Medicare).
                 It is proportional, kind of.
-                For people who make less than $176,000, 6.2%of their income is taxed via payroll taxes.
-                However, if you make more than $176,000, the remaining income isn’t taxed.
+                For people who make less than $184,500, 6.2%of their income is taxed via payroll taxes.
+                However, if you make more than $184,500, the remaining income isn’t taxed.
                 Take someone who made $50,000 last year.
                 6.2%of their paycheck is taxed as payroll tax.
                 Take someone who made $500,000 last year.
-                Because only the first $176,000 is taxable via these payroll taxes, they pay only $10,912 in payroll taxes (or about 2.2%).
+                Because only the first $184,500 is taxable via these payroll taxes, they pay only $11,439 in payroll taxes (or about 2.3%).
                 So, are payroll taxes proportional or regressive?
             </p>
         </subsection>
@@ -268,7 +268,7 @@
 
                     <li>
                         <p>
-                            <em>Standard Deduction</em> - The IRS can’t really track all legitimate deductible expenses for every citizen. So, there is the “standard deduction.’’ The standard deduction is an option for tax payers in which they can claim that they have spent an “average’’ amount of money on deductible expenses. For 2024, the standard deduction was $14,600 for a single person (or married and filing separately) and $29,200 for a married couple. Claiming the standard deduction reduces your taxable income from your AGI by that amount. It is simple and easy. It works well for people who do not want to track their deductible expenses or for families who don’t actually have that much in deductible expenses. If you take the standard deduction, you cannot claim any other deductions. So, for people who have a lot of deductible expenses, they should not take the standard deductible.
+                            <em>Standard Deduction</em> - The IRS can’t really track all legitimate deductible expenses for every citizen. So, there is the “standard deduction.’’ The standard deduction is an option for tax payers in which they can claim that they have spent an “average’’ amount of money on deductible expenses. For 2026, the standard deduction was $14,600 for a single person (or married and filing separately) and $29,200 for a married couple. Claiming the standard deduction reduces your taxable income from your AGI by that amount. It is simple and easy. It works well for people who do not want to track their deductible expenses or for families who don’t actually have that much in deductible expenses. If you take the standard deduction, you cannot claim any other deductions. So, for people who have a lot of deductible expenses, they should not take the standard deductible.
                         </p>
                     </li>
 
@@ -305,25 +305,25 @@
                 The function of tax brackets is a little weird, but it is designed to be more fair.
                 When I said that those who make more pay a higher tax rate, I was partially lying.
                 Let’s take the two lowest tax brackets as examples.
-                For 2024, the lowest tax bracket applies to those with taxable incomes between $0 and $11,600, which has a tax rate of 10%.
-                The second lowest applies to those with taxable incomes between $11,601 and $47,150, which has a tax rate of 12%.
+                For 2026, the lowest tax bracket applies to those with taxable incomes between $0 and $12,400, which has a tax rate of 10%.
+                The second lowest applies to those with taxable incomes between $12,401 and $50,400, which has a tax rate of 12%.
                 Let’s take two people, one with taxable income of $10,000 and one with taxable income of $20,000.
                 The idea is that it would be unfair for the one who has higher taxable income to pay a higher rate on the same amount than the one with the lower taxable income.
             </p>
 
             <p>
                 Here is the compromise.
-                The first person pays the 10%on their taxable income, which would work out to be $1,000.
-                The second person also pays only 10%on their taxable income for the <alert>first</alert> $11,600.
-                The remaining $8,400 of their $20,000 taxable income would be taxed at the higher 12%rate.
-                So, they’d owe <m>11,600 \times 0.1 + 8,400 \times 0.12 = \$2,168.</m>
+                The first person pays the 10% on their taxable income, which would work out to be $1,000.
+                The second person also pays only 10% on their taxable income for the <alert>first</alert> $12,400.
+                The remaining $7,600 of their $20,000 taxable income would be taxed at the higher 12% rate.
+                So, they’d owe <m>12,400 \times 0.1 + 7,600 \times 0.12 = \$2,152.</m>
             </p>
         </subsection>
 
         <subsection xml:id="subsec-Activity-Determine-How-Much-You-Owe">
             <title>Activity: Determine How Much You Owe</title>
             <p>
-                Below are the tax brackets and tax rates for incomes in 2024.
+                Below are the tax brackets and tax rates for incomes in 2026.
             </p>
 
             <p>
@@ -343,7 +343,7 @@
                           10<percent />
                         </cell>
                         <cell right="medium">
-                          <dollar />0 to <dollar />11,600
+                          <dollar />0 to <dollar />12,400
                         </cell>
                       </row>
                       <row bottom="medium">
@@ -351,7 +351,7 @@
                           12<percent />
                         </cell>
                         <cell right="medium">
-                          <dollar />11,601 to <dollar />47,150
+                          <dollar />12,401 to <dollar />50,400
                         </cell>
                       </row>
                       <row bottom="medium">
@@ -359,7 +359,7 @@
                           22<percent />
                         </cell>
                         <cell right="medium">
-                          <dollar />47,151 to <dollar />100,525
+                          <dollar />50,401 to <dollar />105,700
                         </cell>
                       </row>
                       <row bottom="medium">
@@ -367,7 +367,7 @@
                           24<percent />
                         </cell>
                         <cell right="medium">
-                          <dollar />100,526 to <dollar />191,950
+                          <dollar />105,701 to <dollar />201,775
                         </cell>
                       </row>
                       <row bottom="medium">
@@ -375,7 +375,7 @@
                           32<percent />
                         </cell>
                         <cell right="medium">
-                          <dollar />191,951 to <dollar />243,725
+                          <dollar />201,776 to <dollar />256,225
                         </cell>
                       </row>
                       <row bottom="medium">
@@ -383,7 +383,7 @@
                           35<percent />
                         </cell>
                         <cell right="medium">
-                          <dollar />243,726 to <dollar />609,350
+                          <dollar />256,226 to <dollar />640,600
                         </cell>
                       </row>
                       <row bottom="medium">
@@ -391,7 +391,7 @@
                           37<percent />
                         </cell>
                         <cell right="medium">
-                          <dollar />609,351 and up
+                          <dollar />640,601 and up
                         </cell>
                       </row>
                     </tabular>
@@ -407,7 +407,7 @@
                 <ol>
                     <li>
                         <p>
-                            $48,000
+                            $51,000
                         </p>
                     </li>
 
@@ -432,13 +432,13 @@
             </p>
 
             <p>
-                1 - $48,000 lies in the third bracket.
-                So, they would pay 10%on the first $11,600.
-                They would pay $12 on the amounts from $11,601 to $47,150.
-                They would pay 22%on the remaining $850.
-                (850 was calculated from <m>48,000 - 47,150</m>.) The key here is that you apply the tax rate to the amount within each tax bracket.
-                The first bracket has a span of <m>11,600 - 0 = 11,600</m>.
-                The second bracket has a span of <m>47,150 - 11,600 = 35,550.</m> So, the total amount of tax owed is <m>(11,600 \times 0.1) + (35,550 \times 0.12) + (850 \times 0.22) = \$5,613</m>.
+                1 - $51,000 lies in the third bracket.
+                So, they would pay 10% on the first $12,400.
+                They would pay 12% on the amounts from $12,401 to $50,400.
+                They would pay 22%on the remaining $600.
+                (850 was calculated from <m>51,000 - 50,400</m>.) The key here is that you apply the tax rate to the amount within each tax bracket.
+                The first bracket has a span of <m>12,400 - 0 = 12,400</m>.
+                The second bracket has a span of <m>50,400 - 12,400 = 38,000.</m> So, the total amount of tax owed is <m>(12,400 \times 0.1) + (38,000 \times 0.12) + (600 \times 0.22) = \$5,932</m>.
             </p>
         </subsection>
     </section>
